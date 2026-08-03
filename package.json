@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "tsx watch src/index.ts",
-    "build": "tsc",
-    "start": "node dist/index.js",
+    "dev": "node init && tsx watch src/index.ts",
+    "build": "node init && tsc",
+    "start": "node init && node dist/index.js",
     "nginx:setup": "tsx scripts/setup-nginx.ts",
     "nginx:renew": "tsx scripts/renew-certs.ts"
   },
@@ -13,7 +13,8 @@
     "@hono/node-server": "^1.13.8",
     "dotenv": "^17.4.2",
     "hono": "^4.7.6",
-    "mongodb": "^6.12.0"
+    "mongodb": "^6.12.0",
+    "node-fetch": "^3.3.2"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",
